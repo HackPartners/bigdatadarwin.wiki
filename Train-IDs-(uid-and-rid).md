@@ -7,3 +7,5 @@ After digging a bit on the topic (docs and queries on our databases) we can draw
 `uid` is the service ID across all days.
 
 Meaning that, there can be more services (Schedule items) with the same `uid` and different `rid`. `uid` can be used to track the same service across all days, where `rid` uniquely identifies a service on a specific date.
+
+To uniquely identify a service it is probably the safest to use both `rid` and `uid`.
